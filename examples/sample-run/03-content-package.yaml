@@ -1,0 +1,112 @@
+id: 2026-03-13-lumen-auto-summary
+status: awaiting_owner
+version: 3
+channel: instagram
+format: carousel
+topic: "Lumen Notes (fictional) Auto-Summary and its 20,000-character limit"
+owner_language: en
+target_publish:
+  date: "2026-03-13"
+  time: "12:00"
+  timezone: America/Sao_Paulo
+
+research:
+  summary: "Auto-Summary creates 5 bullets and action items after a note is saved; Team plan and above; beta."
+  claims:
+    - claim: "Available on the Team plan and above"
+      source_url: https://example.com/lumen/blog/auto-summary
+      source_date: "2026-03-03"
+      source_type: official
+    - claim: "Notes longer than 20,000 characters are truncated before summarizing"
+      source_url: https://example.com/lumen/docs/limits
+      source_date: "2026-03-03"
+      source_type: official
+    - claim: "Admins can turn the feature off per workspace"
+      source_url: https://example.com/lumen/docs/admin
+      source_date: "2026-03-03"
+      source_type: official
+  risks:
+    - "Labelled beta in the docs"
+    - "Data retention of summaries unknown; not claimed"
+
+strategy:
+  audience: "Team leads who run weekly meetings"
+  pain_point: "The meeting summary misses the end of the meeting"
+  angle: "A checklist for Auto-Summary, centered on the truncation limit"
+  pillar: "Productivity tools"
+  series_badge: "NEW FEATURE"
+  goal_metric: saves
+  cta_variant: keyword
+  cta_keyword: CHECKLIST
+  deliverable_behind_cta: "One-page meeting note setup checklist"
+
+copy:
+  hook: "Your meeting summary may be missing the last half of the meeting."
+  screens:
+    - n: 1
+      text: "Your meeting summary may be missing half the meeting. NEW FEATURE. Swipe"
+      max_words: 25
+    - n: 2
+      text: "What it does: after you save a note, Lumen creates 5 bullets and a list of action items."
+      max_words: 25
+    - n: 3
+      text: "The catch: notes over 20,000 characters are cut before the summary is made."
+      max_words: 25
+    - n: 4
+      text: "Fix: split long meetings into one note per topic. Keep each note short."
+      max_words: 25
+    - n: 5
+      text: "Admins: you can turn Auto-Summary off per workspace if your team is not ready."
+      max_words: 25
+    - n: 6
+      text: "Want the one-page setup checklist? Comment CHECKLIST."
+      max_words: 25
+  caption: "Auto-Summary is handy, but long notes get truncated before the summary is made. Split long meetings into one note per topic. Comment CHECKLIST and I will send the one-page setup checklist."
+  hashtags: ["#productivity", "#notes", "#teamwork"]
+  cta: "Comment CHECKLIST"
+
+design:
+  variant: light
+  assets:
+    - { path: assets/2026-03-13_new-feature_lumen-auto-summary_01-cover.png, type: slide, dimensions: "1080x1350" }
+    - { path: assets/2026-03-13_new-feature_lumen-auto-summary_02-content.png, type: slide, dimensions: "1080x1350" }
+    - { path: assets/2026-03-13_new-feature_lumen-auto-summary_03-content.png, type: slide, dimensions: "1080x1350" }
+    - { path: assets/2026-03-13_new-feature_lumen-auto-summary_04-content.png, type: slide, dimensions: "1080x1350" }
+    - { path: assets/2026-03-13_new-feature_lumen-auto-summary_05-content.png, type: slide, dimensions: "1080x1350" }
+    - { path: assets/2026-03-13_new-feature_lumen-auto-summary_06-cta.png, type: slide, dimensions: "1080x1350" }
+  source_credits:
+    - "Product logo: vendor's official press kit (fictional URL), retrieved 2026-03-10"
+  checks:
+    canvas: pass
+    fonts_and_colors: pass
+    word_limit: pass
+    safe_areas: pass
+    handle_spelling: pass
+
+review:
+  round: 2
+  verdict: approved
+  issues:
+    - { id: C1, owner_role: copywriter, severity: major, description: "Slide 3 stated the limit as 'about 20k'; docs say 20,000 characters. Use the exact figure.", resolved: true }
+    - { id: D1, owner_role: designer, severity: minor, description: "Handle on slide 5 overlapped the footer; move per the safe-area rule.", resolved: true }
+
+approval:
+  approved_by: owner
+  approved_at: "2026-03-11T19:42:00-03:00"
+  quote: "Approved, schedule it for Friday at noon."
+  package_version: 3
+
+publish:
+  status: scheduled
+  scheduled_for: "2026-03-13T12:00:00-03:00"
+
+history:
+  - { stage: research, at: "2026-03-10T14:10:00-03:00", summary: "4 official claims, 2 risks" }
+  - { stage: strategy, at: "2026-03-10T15:00:00-03:00", summary: "Carousel, keyword CTA, light variant" }
+  - { stage: copy, at: "2026-03-10T16:30:00-03:00", summary: "v1: 6 screens, caption, CTA" }
+  - { stage: design, at: "2026-03-10T18:05:00-03:00", summary: "6 slides rendered, checks pass" }
+  - { stage: review, at: "2026-03-11T09:20:00-03:00", summary: "Round 1: changes requested (C1, D1)" }
+  - { stage: copy, at: "2026-03-11T10:15:00-03:00", summary: "v2: exact limit figure" }
+  - { stage: design, at: "2026-03-11T10:40:00-03:00", summary: "v3: slide 5 re-rendered" }
+  - { stage: review, at: "2026-03-11T11:30:00-03:00", summary: "Round 2: approved" }
+  - { stage: approval, at: "2026-03-11T19:42:00-03:00", summary: "Owner approved package v3" }
